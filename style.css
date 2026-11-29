@@ -47,13 +47,13 @@ body {
     background-size: contain;
     pointer-events: none;
 }
-#stage2, #stage2-cutscene, #stage4-cutscene {
+#stage2, #stage1-cutscene, #stage4-cutscene {
     width: 100vw;
     height: 100vh;
     position: relative;
     overflow: hidden;
 }
-#stage1, #stage3, #stage3-trans, #stage5, #stage6, #stage10 {
+#stage1, #stage3, #stage3-trans, #stage5, #stage6, #stage10, #stage1-trans{
     position: absolute;
     top: 0;
     left: 0;
@@ -101,7 +101,7 @@ body {
     background-size: 1536px 1152px; /* 192*4 và 144*4 */
 
 }
-#stage2-character, #stage4-character-cutscene, #stage2-cutscene-character, #stage4-character, #stage7-character, #stage8-character, #stage5-character, #stage6-character {
+#stage2-character, #stage4-character-cutscene, #stage1-cutscene-character, #stage4-character, #stage7-character, #stage8-character, #stage5-character, #stage6-character {
     width: 48px;   /* kích thước chuẩn trong game */
     height: 48px;
     background-size: 384px 288px;
@@ -385,7 +385,7 @@ body {
     overflow-wrap: break-word;
     word-break: break-word;
 }
-#TB-btn {
+.TB-btn {
     display: block; /* Phải có để margin-left: auto ăn */
     margin-top: 12px;
     margin-left: auto;
@@ -409,14 +409,14 @@ body {
     user-select: none;
     transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
 }
-#TB-btn:hover {
+.TB-btn:hover {
     filter: brightness(1.07);
     transform: translateY(-1px);
     box-shadow:
         inset 0 1px 0 #ffd1bc,
         0 4px 0 #4a2810;
 }
-#TB-btn:active {
+.TB-btn:active {
     transform: translateY(2px);
     box-shadow:
         inset 0 1px 0 #f28152,
@@ -493,14 +493,14 @@ body {
         transform: rotate(-10deg) scale(1.03);
     }
 }
-#cutscene-party #stage2-cutscene-character {
+#cutscene-party #stage1-cutscene-character {
     position: relative;
     left: 0;
     top: 0;
     display: block;
     padding:0;
 }
-#Textbox, #stage2-cutscene-textbox {
+#Textbox, #stage1-cutscene-textbox {
     display: flex;
     flex-direction: column;
     gap: 14px;

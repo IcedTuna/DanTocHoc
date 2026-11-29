@@ -16,7 +16,7 @@ import {
 } from "../stage4/stage4_gameplay.js";
 import {
   stage1Loop,
-  stage2CutsceneLoop,
+  stage1CutsceneLoop,
   stage2Loop,
   stage4CutsceneLoop,
   stage4Loop,
@@ -51,7 +51,7 @@ export function resetActiveTrans() {
 }
 export function resetAllStageOverlays(nextPhaseName = "") {
   const npcCrowd = document.getElementById("npc-crowd");
-  if (npcCrowd && nextPhaseName !== "stage2-cutscene") {
+  if (npcCrowd && nextPhaseName !== "stage1-cutscene") {
     npcCrowd.innerHTML = "";
   }
   const keepingStage4Quest =
@@ -85,7 +85,8 @@ export function resetAllStageOverlays(nextPhaseName = "") {
   }
   [
     "stage1",
-    "stage2-cutscene",
+    "stage1-trans",
+    "stage1-cutscene",
     "stage2",
     "stage3",
     "stage3-trans",
@@ -103,7 +104,7 @@ export function resetAllStageOverlays(nextPhaseName = "") {
   });
 
   if (dom.mapObject) {
-    const useSvgMap = ["stage2-cutscene", "stage2", "stage4-cutscene"].includes(nextPhaseName);
+    const useSvgMap = ["stage1-cutscene", "stage2", "stage4-cutscene"].includes(nextPhaseName);
     dom.mapObject.style.display = useSvgMap ? "block" : "none";
   }
 
@@ -145,11 +146,18 @@ export function enterStage1Phase() {
   }
   requestAnimationFrame(stage1Loop);
 }
-export function enterStage2CutscenePhase() {
+export function enterStage1Route1Phase() {
+  resetAllStageOverlays("stage1-trans");
+  state.gamePhase = "stage1-trans";
+  state.lastTime = 0;
+  const stage1Trans = document.getElementById("stage1-trans");
+  stage1Trans.style.display="flex";
+}
+export function enterStage1CutscenePhase() {
   beginPhase({
-    phaseName: "stage2-cutscene",
-    stageId: "stage2-cutscene",
-    charId: "stage2-cutscene-character",
+    phaseName: "stage1-cutscene",
+    stageId: "stage1-cutscene",
+    charId: "stage1-cutscene-character",
     scale: 2,
     display: "block",
     anim: "walk",
@@ -182,7 +190,7 @@ export function enterStage2CutscenePhase() {
     dom.party.style.top = state.posY + "px";
   }
 
-  const s2CutsceneTb = document.getElementById("stage2-cutscene-textbox");
+  const s2CutsceneTb = document.getElementById("stage1-cutscene-textbox");
   if (s2CutsceneTb) s2CutsceneTb.style.display = "block";
   if (dom.textbox1) dom.textbox1.style.display = "block";
   if (dom.textbox2) dom.textbox2.style.display = "none";
@@ -193,7 +201,7 @@ export function enterStage2CutscenePhase() {
   state.facingLeft = false;
   updateFacing();
 
-  requestAnimationFrame(stage2CutsceneLoop);
+  requestAnimationFrame(stage1CutsceneLoop);
 }
 export function enterStage2Phase() {
   beginPhase({

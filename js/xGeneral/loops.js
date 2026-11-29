@@ -61,7 +61,6 @@ function updateCrowdAnimation(crowdId, selector, deltaTime) {
     npc.style.backgroundPosition = bgPos;
   });
 }
-
 export function stage1Loop(timestamp) {
   if (state.gamePhase !== "stage1") return;
   const deltaTime = state.lastTime ? timestamp - state.lastTime : 0;
@@ -69,9 +68,8 @@ export function stage1Loop(timestamp) {
   animate(deltaTime);
   requestAnimationFrame(stage1Loop);
 }
-
-export function stage2CutsceneLoop(timestamp) {
-  if (state.gamePhase !== "stage2-cutscene") return;
+export function stage1CutsceneLoop(timestamp) {
+  if (state.gamePhase !== "stage1-cutscene") return;
   const rawDelta = state.lastTime ? timestamp - state.lastTime : 0;
   state.lastTime = timestamp;
   const deltaTime = Math.min(rawDelta, 100);
@@ -130,9 +128,8 @@ export function stage2CutsceneLoop(timestamp) {
   }
 
   animate(deltaTime);
-  requestAnimationFrame(stage2CutsceneLoop);
+  requestAnimationFrame(stage1CutsceneLoop);
 }
-
 export function stage2Loop(timestamp) {
   if (state.gamePhase !== "stage2") return;
 
@@ -195,7 +192,6 @@ export function stage2Loop(timestamp) {
   animate(deltaTime);
   requestAnimationFrame(stage2Loop);
 }
-
 export function stage4CutsceneLoop(timestamp, onComplete) {
   if (state.gamePhase !== "stage4-cutscene") return;
 
@@ -226,7 +222,6 @@ export function stage4CutsceneLoop(timestamp, onComplete) {
   animate(deltaTime);
   requestAnimationFrame((ts) => stage4CutsceneLoop(ts, onComplete));
 }
-
 export function stage4IntroLoop(timestamp) {
   if (state.gamePhase !== "stage4-intro") return;
   const deltaTime = state.lastTime ? timestamp - state.lastTime : 0;
@@ -234,7 +229,6 @@ export function stage4IntroLoop(timestamp) {
   animate(deltaTime);
   requestAnimationFrame(stage4IntroLoop);
 }
-
 export function stage4Loop(timestamp) {
   if (state.gamePhase !== "stage4") return;
 
@@ -308,7 +302,6 @@ export function stage4Loop(timestamp) {
   updateStage4QuestProximity();
   requestAnimationFrame(stage4Loop);
 }
-
 export function stage5Loop(timestamp) {
   if (state.gamePhase !== "stage5") return;
 

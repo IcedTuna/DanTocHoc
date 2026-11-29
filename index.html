@@ -35,27 +35,35 @@
         </div>
         <div id="stage1-character" class="character"></div>
     </div>
-    <div id="stage2-cutscene" style="display: none;">
+    <div id="stage1-cutscene" style="display: none;">
         <div id="cutscene-party" style="display: none; position: absolute;">
             <img id="buffalo" src="img/Buffalo.png" alt="Buffalo">
-            <div id="stage2-cutscene-character" class="character"></div>
+            <div id="stage1-cutscene-character" class="character"></div>
             <img id="exclamation" src="img/Exclamation.png" alt="!!!" style="display:none;">
         </div>
-        <div id="stage2-cutscene-textbox">
+        <div id="stage1-cutscene-textbox">
             <div id="Textbox1" class="tb-box">
                 <p class="TB-p">Bạn là người từ vùng Vân Nam (Trung Quốc) xuống qua 3 đợt (Thái Trắng thế kỷ II, Thái Đen thế kỷ XI–XII, Thái Mộc Châu thế kỷ XIV), mang nhân chủng Mongoloid phương Nam.</p>
+                <button id="Textbox2" class="TB-btn">Bắt đầu →</button>
             </div>
-            <div id="Textbox2" class="tb-box">
-                <p class="TB-p">Nhưng vùng đất này vốn dĩ đã có đông đúc dân bản địa, nên bạn không có nhiều lựa chọn. Giờ hãy cùng nhau trải nghiệm qua góc nhìn của người dân bản địa nhé!</p>
-                <button id="TB-btn">Bắt đầu →</button>
-            </div>
+            
         </div>
         <div id="npc-crowd"></div>
+    </div>
+    <div id="stage1-trans" style="display: none;
+    justify-content: center;
+    align-items: center;  
+    width: 100%;
+    height: 100%;">
+        <div class="tb-box" style="display:block; width:50%">
+            <p class="TB-p">Không ai được chọn nơi mình sinh ra. Rất tiếc, vì ba mẹ bạn không phải dân bản địa, nên bạn thật ra cũng đã di cư cùng họ!</p>
+            <button id="Textbox4" class="TB-btn">Tiếp tục →</button>
+        </div>
     </div>
     <div id="stage2" style="display: none;">
         <div id="Textbox">
             <div id="Textbox3" class="tb-box" style="flex-direction: column;">
-                <p class="TB-p">Bạn là một người dân bản địa. <br>
+                <p class="TB-p">
                 Hãy bắt đầu hành trình của bạn!</p>
                 <p class = "hint">Nhấn W/A/S/D để tiếp tục</p>
             </div>

@@ -1,10 +1,12 @@
 import { dom, state } from "./state.js";
 import { initialize } from "./xGeneral/b_helpers.js";
 import { initRegionMap } from "./xGeneral/a_regionMap.js";
+
 import { fitMapFrame } from "./xGeneral/c_stageMap.js";
 import {
   enterStage1Phase,
-  enterStage2CutscenePhase,
+  enterStage1Route1Phase,
+  enterStage1CutscenePhase,
   enterStage2Phase,
   enterStage3Phase,
   enterStage4Phase,
@@ -23,7 +25,7 @@ import {
 // --- Phase Registry (dùng chung cho nút & nav bar sau này) ---
 export const phaseHandlers = {
   "stage1": enterStage1Phase,
-  "stage2-cutscene": enterStage2CutscenePhase,
+  "stage1-cutscene": enterStage1CutscenePhase,
   "stage2": enterStage2Phase,
   "stage3-trans": enterStage3Phase,
   "stage4": enterStage4Phase
@@ -58,9 +60,14 @@ if (debugToggle && debugPanel) {
     debugToggle.setAttribute("aria-expanded", String(!isCollapsed));
   });
 }
+function showTextbox() {
+
+}
 // --- Button & Phase Events ---
-document.getElementById("Route1")?.addEventListener("click", enterStage2Phase);
-document.getElementById("Route2")?.addEventListener("click", enterStage2CutscenePhase);
+document.getElementById("Route1")?.addEventListener("click", enterStage1Route1Phase);
+document.getElementById("Route2")?.addEventListener("click", enterStage1CutscenePhase);
+document.getElementById("Textbox2")?.addEventListener("click", enterStage2Phase);
+document.getElementById("Textbox4")?.addEventListener("click", enterStage1CutscenePhase);
 dom.tbBtn?.addEventListener("click", enterStage2Phase);
 document.getElementById("a1")?.addEventListener("click", enterStage1Phase);
 document.getElementById("a2")?.addEventListener("click", enterStage2Phase);
@@ -72,7 +79,6 @@ document.getElementById("a4game")?.addEventListener("click", enterStage4Gameplay
 document.getElementById("a6")?.addEventListener("click", enterStage6Phase);
 document.getElementById("a7")?.addEventListener("click", enterStage7Phase);
 document.getElementById("a7cut")?.addEventListener("click", enterStage7CutscenePhase);
-
 document.getElementById("a8")?.addEventListener("click", enterStage8Phase);
 document.getElementById("a9")?.addEventListener("click", enterStage9Phase);
 document.getElementById("a10")?.addEventListener("click", enterStage10Phase);
