@@ -1,0 +1,233 @@
+{
+  "tileSize": 16,
+  "walkable": {
+    "default": true,
+    "blockedClusters": [
+      "House",
+      "debug_markers",
+      "forest_dense_a_curves",
+      "forest_dense_b_curves",
+      "water_grass_path_cross",
+      "water_grass_clean_curves",
+      "water_plain_curves",
+      "water_sand_curves",
+      "water_shallow_curves",
+      "water_deep_hole_curves",
+      "water_path_medium_left",
+      "water_deep_curves",
+      "water_path_medium_right",
+      "cliff_outer_curves",
+      "cliff_concave_curves_2x2",
+      "cliff_inner_curves",
+      "cliff_concave_inner_curves_2x2"
+    ],
+    "walkableClusters": [
+      "water_grass_curves",
+      "water_path_vertical",
+      "water_path_horizontal",
+      "grass_curves",
+      "dirt_curves",
+      "dirt_path_horizontal",
+      "dirt_path_vertical",
+      "dirt_path_single",
+      "dirt_path_cross",
+      "dirt_path_expand_curves",
+      "dirt_path_inner_curves",
+      "dirt_path_on_grass_cross",
+      "bridge_curves",
+      "bridge_path_horizontal",
+      "bridge_path_vertical",
+      "cliff_stairs_path_cross",
+      "cliff_inner_stairs_path_cross",
+      "forest_path_frame",
+      "forest_path_column_a"
+    ]
+  },
+  "clusters": {
+    "grass_curves": {
+      "7": [0, 0], "8": [1, 0], "9": [2, 0],
+      "4": [0, 1], "5": [1, 1], "6": [2, 1],
+      "2": [1, 2], "3": [2, 2]
+    },
+
+    "dirt_curves": {
+      "7": [4, 0], "8": [5, 0], "9": [6, 0],
+      "4": [4, 1], "5": [5, 1], "6": [6, 1],
+      "1": [4, 2], "2": [5, 2], "3": [6, 2]
+    },
+    "dirt_path_horizontal": {
+      "1": [4, 3], "2": [5, 3], "3": [6, 3]
+    },
+    "dirt_path_vertical": {
+      "8": [3, 0],
+      "5": [3, 1],
+      "2": [3, 2]
+    },
+    "dirt_path_single": {
+      "5" : [3,3]
+    },
+    "dirt_path_cross": {
+                  "8": [8, 0],
+      "4": [7, 1], "5": [8, 1], "6": [9, 1],
+                  "2": [8, 2]
+    },
+    "dirt_path_expand_curves": {
+      "7": [10, 0], "8": [11, 0], "9": [12, 0],
+      "4": [10, 1],                "6": [12, 1],
+      "1": [10, 2], "2": [11, 2], "3": [12, 2]
+    },
+    "dirt_path_inner_curves": {
+      "8": [13, 0], "9": [14, 0],
+      "5": [13, 1], "6": [14, 1],
+      "2": [13, 2], "3": [14, 2]
+    },
+
+    "cliff_outer_curves": {
+      "7": [0, 4], "8": [1, 4], "9": [2, 4],
+      "4": [0, 5],              "6": [2, 5],
+      "1": [0, 6], "2": [1, 6], "3": [2, 6]
+    },
+    "cliff_concave_curves_2x2": {
+      "7": [3, 4], "8": [4, 4],
+      "4": [3, 5], "5": [4, 5]
+    },
+    "cliff_stairs_path_cross": {
+      "8": [6, 4],
+      "4": [5, 5], "6": [7, 5],
+      "2": [6, 6]
+    },
+    "dirt_path_on_grass_cross": {
+      "8": [9, 4],
+      "4": [8, 5], "6": [10, 5],
+      "2": [9, 6]
+    },
+    "cliff_inner_curves": {
+      "7": [11, 4], "8": [12, 4], "9": [13, 4],
+      "4": [11, 5],               "6": [13, 5],
+      "1": [11, 6], "2": [12, 6], "3": [13, 6]
+    },
+    "cliff_concave_inner_curves_2x2": {
+      "7": [14, 4], "8": [15, 4],
+      "4": [14, 5], "5": [15, 5]
+    },
+    "cliff_inner_stairs_path_cross": {
+      "8": [17, 4],
+      "4": [16, 5], "6": [18, 5],
+      "2": [17, 6]
+    },
+    "debug_markers": {
+      "lime": [21, 4],
+      "red": [22, 4],
+      "cyan": [21, 5],
+      "gray": [22, 5]
+    },
+
+    "forest_dense_a_curves": {
+      "7": [0, 7], "8": [1, 7], "9": [2, 7],
+      "4": [0, 8], "5": [1, 8], "6": [2, 8],
+      "1": [0, 9], "2": [1, 9], "3": [2, 9]
+    },
+    "forest_path_frame": {
+      "7": [3, 7],              "9": [5, 7],
+      "1": [3, 9], "2": [4, 9], "3": [5, 9]
+    },
+    "forest_dense_b_curves": {
+      "7": [6, 7], "8": [7, 7], "9": [8, 7],
+      "4": [6, 8], "5": [7, 8], "6": [8, 8],
+      "3": [8, 9]
+    },
+    "forest_path_column_a": {
+      "top": [9, 7],
+      "mid": [9, 8],
+      "bot": [9, 9]
+    },
+
+    "water_path_vertical": {
+      "8": [0, 10],
+      "5": [0, 11],
+      "2": [0, 12],
+      "single": [0, 13]
+    },
+    "water_grass_curves": {
+      "7": [1, 10], "8": [2, 10], "9": [3, 10],
+      "4": [1, 11], "5": [2, 11], "6": [3, 11],
+      "1": [1, 12], "2": [2, 12], "3": [3, 12]
+    },
+    "water_path_horizontal": {
+      "4": [1, 13], "5": [2, 13], "6": [3, 13]
+    },
+    "water_grass_path_cross": {
+      "8": [5, 10],
+      "4": [4, 11], "5": [5, 11], "6": [6, 11],
+      "2": [5, 12]
+    },
+    "water_grass_clean_curves": {
+      "7": [7, 10], "8": [8, 10], "9": [9, 10],
+      "4": [7, 11], "5": [8, 11], "6": [9, 11],
+      "1": [7, 12], "2": [8, 12], "3": [9, 12]
+    },
+    "water_plain_curves": {
+      "7": [10, 10], "8": [11, 10], "9": [12, 10],
+      "4": [10, 11], "5": [11, 11], "6": [12, 11],
+      "1": [10, 12], "2": [11, 12], "3": [12, 12]
+    },
+    "water_sand_curves": {
+      "7": [13, 10], "8": [14, 10], "9": [15, 10],
+      "4": [13, 11], "5": [14, 11], "6": [15, 11],
+      "1": [13, 12], "2": [14, 12], "3": [15, 12]
+    },
+    "water_shallow_curves": {
+      "7": [16, 10], "8": [17, 10], "9": [18, 10],
+      "4": [16, 11], "5": [17, 11], "6": [18, 11],
+      "1": [16, 12], "2": [17, 12], "3": [18, 12]
+    },
+    "water_deep_hole_curves": {
+      "7": [19, 10], "8": [20, 10], "9": [21, 10],
+      "4": [19, 11],                "6": [21, 11],
+      "1": [19, 12], "2": [20, 12], "3": [21, 12]
+    },
+    "water_path_medium_left": {
+      "8": [22, 10],
+      "5": [22, 11],
+      "2": [22, 12]
+    },
+    "water_deep_curves": {
+      "7": [23, 10], "8": [24, 10], "9": [25, 10],
+      "4": [23, 11], "5": [24, 11], "6": [25, 11],
+      "1": [23, 12], "2": [24, 12], "3": [25, 12]
+    },
+    "water_path_medium_right": {
+      "8": [26, 10],
+      "5": [26, 11],
+      "2": [26, 12]
+    },
+    "bridge_curves": {
+      "7": [1, 14], "8": [2, 14], "9": [3, 14],
+      "4": [1, 15], "5": [2, 15], "6": [3, 15],
+      "1": [1, 16], "2": [2, 16], "3": [3, 16]
+    },
+    "bridge_path_horizontal": {
+      "1": [1, 17], "2": [2, 17], "3": [3, 17]
+    },
+    "bridge_path_vertical": {
+      "8": [0, 14],
+      "5": [0, 15],
+      "2": [0, 16]
+    },
+    "House": {
+      "7": [0, 18], "8": [1, 18], "9": [2, 18],
+      "4": [0, 19], "5": [1, 19], "6": [2, 19],
+      "1": [0, 20], "2": [1, 20], "3": [2, 20]
+    }
+  },
+  "aliases": {
+    "0,2": { "terrain": "grass_curves", "dir": "5" },
+    "4,7": { "terrain": "forest_dense_a_curves", "dir": "8" },
+    "3,8": { "terrain": "forest_dense_a_curves", "dir": "4" },
+    "5,8": { "terrain": "forest_dense_a_curves", "dir": "6" },
+    "11, 31": { "terrain": "debug_markers", "dir": "red" },
+    "5,4": null,
+    "6,9": { "terrain": "forest_dense_b_curves", "dir": "7" },
+    "7,9": { "terrain": "forest_dense_b_curves", "dir": "8" }
+  }
+}

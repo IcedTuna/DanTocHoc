@@ -1,0 +1,8611 @@
+{
+  "name": "Ruộng",
+  "tileSize": 16,
+  "cols": 48,
+  "rows": 24,
+  "pixelWidth": 768,
+  "pixelHeight": 384,
+  "layers": [
+    {
+      "id": 1,
+      "name": "Ground (Nền)",
+      "visible": true,
+      "grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": 1795362871210,
+      "name": "Ground (Nền) (Append)",
+      "visible": true,
+      "grid": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "id": 1795362871212,
+      "name": "Objects (Vật thể) (Append)",
+      "visible": true,
+      "grid": [
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "2",
+            "coord": [
+              3,
+              2
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "8",
+            "coord": [
+              3,
+              0
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "1",
+            "coord": [
+              4,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          }
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          }
+        ],
+        [
+          null,
+          null,
+          {
+            "cluster": "forest_dense_b_curves",
+            "key": "9",
+            "coord": [
+              8,
+              7
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          null,
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "2",
+            "coord": [
+              5,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_horizontal",
+            "key": "3",
+            "coord": [
+              6,
+              3
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          null,
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          },
+          {
+            "cluster": "dirt_path_vertical",
+            "key": "5",
+            "coord": [
+              3,
+              1
+            ],
+            "rot": 0,
+            "flipX": false,
+            "flipY": false
+          }
+        ]
+      ]
+    }
+  ]
+}

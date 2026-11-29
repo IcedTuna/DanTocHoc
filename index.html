@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel Map Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="debug-toggle" type="button" aria-expanded="false" aria-label="Bật/tắt menu debug">
+    <span class="hamburger-icon" aria-hidden="true"></span>
+    </button>
+
+    <div id="debug-button" class="is-collapsed">
+    <div><button id="a1" type="button">enter1</button></div>
+    <div><button id="a2" type="button">enter2</button></div>
+    <div><button id="a3" type="button">enter3</button></div>
+    <div><button id="a4" type="button">enter4</button></div>
+    <div><button id="a4game" type="button">enter4game</button></div>
+    <div><button id="a4out" type="button">enter4outro</button></div>
+    <div><button id="a5" type="button">enter5</button></div>
+    <div><button id="a6" type="button">enter6</button></div>
+    <div><button id="a7" type="button">enter7</button></div>
+    <div><button id="a7cut" type="button">enter7cut</button></div>
+    <div><button id="a8" type="button">enter8</button></div>
+    <div><button id="a9" type="button">enter9</button></div>
+    <div><button id="a10" type="button">enter10</button></div>
+    </div>
+    <div id="game-background"></div>
+    <object id="map-object" type="image/svg+xml" data="img/BanDo_Vietnam_ColorMask.svg"></object>
+    <div id="stage1">
+        <div id="Q-stage1">Bạn từ đâu đến?</div>
+        <div id="route-choices" class="route-choices">
+            <button id="Route1" class="Q-btn">Dân bản địa</button>
+            <button id="Route2" class="Q-btn">Dân di cư</button>
+        </div>
+        <div id="stage1-character" class="character"></div>
+    </div>
+    <div id="stage2-cutscene" style="display: none;">
+        <div id="cutscene-party" style="display: none; position: absolute;">
+            <img id="buffalo" src="img/Buffalo.png" alt="Buffalo">
+            <div id="stage2-cutscene-character" class="character"></div>
+            <img id="exclamation" src="img/Exclamation.png" alt="!!!" style="display:none;">
+        </div>
+        <div id="stage2-cutscene-textbox">
+            <div id="Textbox1" class="tb-box">
+                <p class="TB-p">Bạn là người từ vùng Vân Nam (Trung Quốc) xuống qua 3 đợt (Thái Trắng thế kỷ II, Thái Đen thế kỷ XI–XII, Thái Mộc Châu thế kỷ XIV), mang nhân chủng Mongoloid phương Nam.</p>
+            </div>
+            <div id="Textbox2" class="tb-box">
+                <p class="TB-p">Nhưng vùng đất này vốn dĩ đã có đông đúc dân bản địa, nên bạn không có nhiều lựa chọn. Giờ hãy cùng nhau trải nghiệm qua góc nhìn của người dân bản địa nhé!</p>
+                <button id="TB-btn">Bắt đầu →</button>
+            </div>
+        </div>
+        <div id="npc-crowd"></div>
+    </div>
+    <div id="stage2" style="display: none;">
+        <div id="Textbox">
+            <div id="Textbox3" class="tb-box">
+                <p class="TB-p">Bạn là một người dân bản địa. <br>
+                Hãy bắt đầu hành trình của bạn!</p>
+            </div>
+        </div>
+        <div id="stage2-character" class="character"></div>
+        <div id="region-notification-container"></div>
+    </div>
+    <div id="stage3-trans" style="display: none;">
+        <div class="tb-box tb-box--center">
+            <h1 id="s3-trans-head"></h1>
+            <p id="s3-trans-text" class="TB-p"></p>
+            <span class="hint">Hãy nhấn bất cứ đâu để tiếp tục</span>
+        </div>
+    </div>
+    <div id="stage4-cutscene">
+        <div id="stage4-character-cutscene" class="character"></div>
+    </div>
+    <div id="stage4" style="display: none;">
+        <div id="stage4-map-frame">
+            <canvas id="stage4-map-canvas"></canvas>
+            <div id="stage4-character" class="character"></div>
+        </div>
+    </div>
+    <div id="stage5" class="stage" style="display: none;">
+        <div id="game-background2"></div>
+        <div id="stage5-character" class="character"></div>
+    </div>
+    <div id="stage6" class="stage" style="display: none;">
+        <div id="game-background3"></div>
+        <div id="stage6-character" class="character"></div>
+    </div>
+    <div id="stage7" style="display: none;">
+        <div id="stage7-map-frame">
+            <canvas id="stage7-map-canvas"></canvas>
+            <div id="stage7-character" class="character"></div>
+        </div>
+    </div>
+    <div id="stage8" style="display: none;">
+        <div id="stage8-map-frame">
+            <canvas id="stage8-map-canvas"></canvas>
+            <div id="stage8-character" class="character"></div>
+        </div>
+    </div>
+    <div id="stage9" style="display: none;">
+        <div id="stage9-map-frame">
+            <canvas id="stage9-map-canvas"></canvas>
+            <div id="stage9-character" class="character"></div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

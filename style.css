@@ -1,0 +1,688 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+}
+
+#map-object {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+
+    opacity: 0%;
+    pointer-events: none;
+}
+#game-background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: url("img/background.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    pointer-events: none;
+}
+#game-background2 {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: url("img/Home.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    pointer-events: none;
+}
+#game-background3 {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    background-image: url("img/Bếp.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    pointer-events: none;
+}
+#stage2, #stage2-cutscene, #stage4-cutscene {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+#stage1, #stage3, #stage3-trans, #stage5, #stage6, #stage10 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100vh;
+    z-index: 12;
+    justify-content: center;
+    align-items: center;
+}
+#stage4, #stage7, #stage8, #stage9 {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #111; /* nền tối viền ngoài khung map */
+    z-index: 10;
+}
+#stage4-map-frame, #stage7-map-frame, #stage8-map-frame, #stage9-map-frame {
+    position: relative;
+    aspect-ratio: 48 / 24;
+    overflow: hidden;
+}
+#stage4-map-canvas, #stage7-map-canvas, #stage8-map-canvas, #stage9-map-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    image-rendering: pixelated;
+}
+.character {
+    position: absolute;
+    background-image: url("img/AnimationSheet.png");
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+#stage1-character, #stage3-character,#stage9-character {
+    width: 192px;   /* ví dụ scale lớn ở stage1 */
+    height: 192px;
+    background-size: 1536px 1152px; /* 192*4 và 144*4 */
+
+}
+#stage2-character, #stage4-character-cutscene, #stage2-cutscene-character, #stage4-character, #stage7-character, #stage8-character, #stage5-character, #stage6-character {
+    width: 48px;   /* kích thước chuẩn trong game */
+    height: 48px;
+    background-size: 384px 288px;
+    display: none;
+}
+
+
+.hint {
+    display: block;
+    margin-top: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(74, 40, 16, 0.52);
+    text-align: right;
+}
+.loading-dots::after {
+    content: "";
+    display: inline-block;
+    width: 2em;
+    text-align: left;
+    animation: dotCycle 1.2s steps(4, end) infinite;
+}
+@keyframes dotCycle {
+    0%   { content: ""; }
+    25%  { content: "."; }
+    50%  { content: ".."; }
+    75%  { content: "..."; }
+    100% { content: ""; }
+}
+#s3-trans-head {
+    margin: 0 0 10px 0;
+    padding-bottom: 8px;
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.25;
+    letter-spacing: 0.4px;
+    color: #3b1c08;
+    border-bottom: 2px dashed rgba(107, 56, 24, 0.35);
+    text-shadow: 1px 1px 0 #f3dfb0;
+}
+#s3-trans-head:empty {
+    display: none;
+}
+
+
+
+#region-notification-container {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    width: 26%;
+    min-width: 220px;
+    height: 220px; /* đủ chiều cao chứa card */
+    padding: 4px;
+    box-sizing: border-box;
+    pointer-events: none;
+    z-index: 1000;
+}
+.region-popup {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: calc(100% - 8px);
+    pointer-events: auto;
+    opacity: 0;
+    transform: translateX(-14px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.region-popup.is-visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+.region-title {
+    margin: 0 0 6px 0;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #4a2810;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.region-terrain {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.45;
+    color: #6b3818;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.region-select-btn {
+    display: block;
+    margin-top: 12px;
+    margin-left: auto;
+    padding: 6px 14px;
+
+    background: linear-gradient(180deg, #ff9666 0%, #e05a2b 100%);
+    color: #fffdf5;
+    text-shadow: 0 1px 0 #7a260c;
+
+    border: 2px solid #5c3317;
+    border-radius: 5px;
+    box-shadow:
+        inset 0 1px 0 #ffc2a6,
+        0 3px 0 #4a2810;
+
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+}
+.region-select-btn:hover {
+    filter: brightness(1.07);
+    transform: translateY(-1px);
+    box-shadow:
+        inset 0 1px 0 #ffd1bc,
+        0 4px 0 #4a2810;
+}
+.region-select-btn:active {
+    transform: translateY(2px);
+    box-shadow:
+        inset 0 1px 0 #f28152,
+        0 1px 0 #4a2810;
+}
+
+
+
+/* Cụm 2 nút xếp dọc, căn giữa phía dưới */
+.route-choices {
+    position: absolute;
+    left: 50%;
+    bottom: 36px;
+    transform: translateX(-50%);
+    z-index: 10;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px; /* khoảng cách giữa 2 nút */
+}
+.Q-btn {
+    min-width: 220px;
+    padding: 12px 28px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: "Courier New", Courier, monospace;
+    color: #fffdf5;
+    text-shadow: 0 2px 0 #386e14;
+
+    background: linear-gradient(180deg, #8fd14f 0%, #5ea82d 100%);
+    border: 3px solid #5c3317;
+    border-radius: 8px;
+    box-shadow:
+        inset 0 2px 0 #c6f08c,
+        0 6px 0 #4a2810,
+        0 10px 16px rgba(74, 40, 16, 0.25);
+
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.15s ease;
+}
+.Q-btn:hover {
+    filter: brightness(1.06);
+    transform: translateY(-2px);
+    box-shadow:
+        inset 0 2px 0 #d5f7a4,
+        0 8px 0 #4a2810,
+        0 13px 20px rgba(74, 40, 16, 0.28);
+}
+.Q-btn:active {
+    transform: translateY(4px);
+    box-shadow:
+        inset 0 1px 0 #a9db67,
+        0 2px 0 #4a2810,
+        0 4px 8px rgba(74, 40, 16, 0.2);
+}
+#Q-stage1 {
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+
+    /* Màu sắc tươi sáng ấm áp kiểu hộp thoại nông trại */
+    background-color: #fff6dc;       /* kem bơ sáng */
+    color: #4a2810;                  /* nâu sẫm dễ đọc, không gắt như đen thuần */
+
+    /* Viền gỗ & khung đôi kiểu retro RPG/Stardew */
+    border: 4px solid #6b3818;
+    border-radius: 6px;
+    outline: 3px solid #e8b878;      /* viền gỗ sáng bao quanh */
+    box-shadow:
+        inset 0 0 0 3px #f3dfb0,     /* đường chỉ sáng bên trong hộp */
+        0 6px 0 #522910,             /* bóng cứng kiểu retro */
+        0 10px 18px rgba(74, 40, 16, 0.22);
+
+    /* Chữ & khoảng đệm */
+    padding: 12px 26px;
+    min-width: 240px;
+    max-width: 90vw;
+    text-align: center;
+    font-family: "Courier New", Courier, monospace; /* hoặc font pixel nếu bạn nhúng thêm */
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    user-select: none;
+}
+#Q-stage3 {
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+
+    /* Màu sắc tươi sáng ấm áp kiểu hộp thoại nông trại */
+    background-color: #fff6dc;       /* kem bơ sáng */
+    color: #4a2810;                  /* nâu sẫm dễ đọc, không gắt như đen thuần */
+
+    /* Viền gỗ & khung đôi kiểu retro RPG/Stardew */
+    border: 4px solid #6b3818;
+    border-radius: 6px;
+    outline: 3px solid #e8b878;      /* viền gỗ sáng bao quanh */
+    box-shadow:
+        inset 0 0 0 3px #f3dfb0,     /* đường chỉ sáng bên trong hộp */
+        0 6px 0 #522910,             /* bóng cứng kiểu retro */
+        0 10px 18px rgba(74, 40, 16, 0.22);
+
+    /* Chữ & khoảng đệm */
+    padding: 12px 26px;
+    min-width: 240px;
+    max-width: 90vw;
+    text-align: center;
+    font-family: "Courier New", Courier, monospace; /* hoặc font pixel nếu bạn nhúng thêm */
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    user-select: none;
+}
+
+.quest-mark {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  transform: translate(-50%, -100%);
+  z-index: 42;
+  pointer-events: none;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+}
+
+.quest-label {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  z-index: 43;
+  pointer-events: none;
+  white-space: nowrap;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 700;
+  font-size: 13px;
+  color: #fff6dc;
+  background: rgba(74, 40, 16, 0.94);
+  border: 2px solid #e8b878;
+  border-radius: 6px;
+  padding: 3px 8px;
+}
+@keyframes popIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.TB-p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.45;
+    text-align: left;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+#TB-btn {
+    display: block; /* Phải có để margin-left: auto ăn */
+    margin-top: 12px;
+    margin-left: auto;
+    padding: 6px 14px;
+
+    background: linear-gradient(180deg, #ff9666 0%, #e05a2b 100%);
+    color: #fffdf5;
+    text-shadow: 0 1px 0 #7a260c;
+
+    border: 2px solid #5c3317;
+    border-radius: 5px;
+    box-shadow:
+        inset 0 1px 0 #ffc2a6,
+        0 3px 0 #4a2810;
+
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+}
+#TB-btn:hover {
+    filter: brightness(1.07);
+    transform: translateY(-1px);
+    box-shadow:
+        inset 0 1px 0 #ffd1bc,
+        0 4px 0 #4a2810;
+}
+#TB-btn:active {
+    transform: translateY(2px);
+    box-shadow:
+        inset 0 1px 0 #f28152,
+        0 1px 0 #4a2810;
+}
+
+#npc-crowd {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+.npc-clone {
+    position: absolute;
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+#cutscene-party {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    align-items: flex-end;
+    gap: 8px;
+    z-index: 5;
+    pointer-events: none;
+}
+#buffalo {
+    display: none;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+#exclamation {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: -8px;
+    right: -8px;
+    object-fit: contain;
+    transform-origin: center;
+    pointer-events: none;
+    z-index: 10;
+    animation:
+        popInExclaim 0.25s cubic-bezier(0.22, 1.4, 0.36, 1) forwards,
+        shakeExclaim 1.2s ease-in-out 0.25s infinite;
+}
+@keyframes popInExclaim {
+    0% {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.35);
+    }
+    100% {
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+    }
+}
+@keyframes shakeExclaim {
+    0%, 100% {
+        transform: rotate(0deg) scale(1);
+    }
+    20% {
+        transform: rotate(15deg) scale(1.06);
+    }
+    40% {
+        transform: rotate(-15deg) scale(1.06);
+    }
+    60% {
+        transform: rotate(10deg) scale(1.03);
+    }
+    80% {
+        transform: rotate(-10deg) scale(1.03);
+    }
+}
+#cutscene-party #stage2-cutscene-character {
+    position: relative;
+    left: 0;
+    top: 0;
+    display: block;
+    padding:0;
+}
+#Textbox, #stage2-cutscene-textbox {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    z-index: 15;
+
+    width: 26%;
+    min-width: 220px;
+    max-height: calc(100% - 48px);
+    overflow-y: auto;
+    padding: 4px;
+    pointer-events: none;
+}
+.tb-box {
+    pointer-events: auto;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px 18px;
+
+    background-color: #fff6dc;
+    color: #4a2810;
+    border: 4px solid #6b3818;
+    border-radius: 6px;
+    outline: 3px solid #e8b878;
+    box-shadow:
+        inset 0 0 0 3px #f3dfb0,
+        0 6px 0 #522910,
+        0 10px 18px rgba(74, 40, 16, 0.22);
+
+    font-family: "Courier New", Courier, monospace;
+    display: none;
+    animation: popIn 0.5s ease-out;
+}
+.stage4-loot-popup {
+  position: absolute;
+  transform: translate(-50%, 0) scale(0.88);
+  opacity: 0;
+  z-index: 45;
+  pointer-events: none;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff6dc;
+  background: rgba(74, 40, 16, 0.9);
+  border: 2px solid #e8b878;
+  border-radius: 6px;
+  padding: 3px 9px;
+  white-space: nowrap;
+  transition:
+    transform 750ms cubic-bezier(0.22, 1.35, 0.36, 1),
+    opacity 750ms ease;
+}
+.stage4-loot-popup.is-shown {
+  opacity: 1;
+  transform: translate(-50%, -32px) scale(1);
+}
+.stage4-loot-popup.is-fading {
+  opacity: 0;
+  transform: translate(-50%, -46px) scale(0.95);
+}
+
+:root {
+  --wood-dark: #3b2314;
+  --wood-mid: #6b3e22;
+  --wood-light: #965a32;
+  --straw-bg: #f6e7c1;
+  --straw-shadow: #d8be88;
+  --leaf-accent: #4f772d;
+  --ink-brown: #2b180d;
+}
+
+#debug-toggle {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 5001;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--straw-bg);
+  background-color: var(--wood-mid);
+  border: 2px solid var(--wood-dark);
+  border-radius: 0;
+  box-shadow:
+    inset 2px 2px 0 var(--wood-light),
+    inset -2px -2px 0 var(--wood-dark),
+    3px 3px 0 rgba(27, 15, 8, 0.75);
+  cursor: pointer;
+  user-select: none;
+}
+
+#debug-toggle:hover {
+  background-color: var(--wood-light);
+}
+
+#debug-toggle:active,
+#debug-toggle[aria-expanded="true"] {
+  background-color: var(--leaf-accent);
+  transform: translate(1px, 1px);
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.25),
+    inset -2px -2px 0 rgba(20, 40, 10, 0.65),
+    2px 2px 0 rgba(27, 15, 8, 0.75);
+}
+
+/* Icon 3 gạch hamburger kiểu pixel */
+.hamburger-icon {
+  position: relative;
+  display: inline-block;
+  width: 14px;
+  height: 2px;
+  background-color: var(--straw-bg);
+  box-shadow:
+    0 -4px 0 var(--straw-bg),
+    0 4px 0 var(--straw-bg);
+}
+
+#debug-button {
+  position: fixed;
+  top: 50px;
+  left: 12px;
+  z-index: 5000;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: min(720px, calc(100vw - 24px));
+  padding: 8px;
+  background-color: rgba(59, 35, 20, 0.92);
+  border: 2px solid var(--wood-dark);
+  border-radius: 0;
+  box-shadow:
+    inset 2px 2px 0 var(--wood-light),
+    inset -2px -2px 0 rgba(20, 10, 4, 0.8),
+    4px 4px 0 rgba(20, 10, 4, 0.7);
+  pointer-events: auto;
+}
+
+#debug-button.is-collapsed {
+  display: none;
+}
+
+#debug-button > div {
+  position: relative;
+}
+
+#debug-button button {
+  padding: 5px 8px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink-brown);
+  background-color: var(--straw-bg);
+  border: 2px solid var(--wood-dark);
+  border-radius: 0;
+  box-shadow:
+    inset 2px 2px 0 #fff7e0,
+    inset -2px -2px 0 var(--straw-shadow),
+    2px 2px 0 var(--wood-dark);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#debug-button button:hover {
+  background-color: #fff3d1;
+  border-color: var(--leaf-accent);
+  color: var(--wood-dark);
+}
+
+#debug-button button:active {
+  transform: translate(1px, 1px);
+  background-color: var(--straw-shadow);
+  box-shadow:
+    inset 2px 2px 0 var(--wood-dark),
+    1px 1px 0 var(--wood-dark);
+}
