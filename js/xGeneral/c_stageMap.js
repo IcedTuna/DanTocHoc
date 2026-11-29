@@ -492,7 +492,7 @@ export function spawnVillageCrops({
   coords = DEFAULT_RICE_COORDS,
   cols = 48,
   rows = 24,
-  src = "../img/Cây Lúa.png",
+  src = DEFAULT_RICE_IMG_SRC,
   alt = "Cây Lúa"
 } = {}) {
   if (!host || !Array.isArray(coords) || !coords.length) return;
