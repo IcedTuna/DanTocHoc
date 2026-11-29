@@ -39,21 +39,6 @@ function loopLog(loopName, payload) {
   }
   console.log(`[Loops:${loopName}]`, payload);
 }
-function getActiveStageContainer(phase) {
-  const frameId =
-    phase === "stage4"
-      ? "stage4-map-frame"
-      : phase === "stage7"
-        ? "stage7-map-frame"
-        : null;
-  const mapFrame = frameId ? getMapFrame(frameId) : null;
-  if (mapFrame) return mapFrame;
-
-  const phaseEl = document.getElementById(phase);
-  if (phaseEl) return phaseEl;
-
-  return state.stage || dom?.stage || null;
-}
 // Tự gắn listener click/tap-to-move 1 lần cho các stage cho phép di chuyển
 bindClickToMove(new Set(["stage2", "stage4", "stage5", "stage7"]));
 

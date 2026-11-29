@@ -333,7 +333,7 @@ export function setCharacterAtTile(col, row, frameId = activeConfig.frameId) {
   const tilePxH = frame.clientHeight / rows;
 
   state.posX = (col + 0.5) * tilePxW - state.displaySize / 2;
-  state.posY = (row + 0.5) * tilePxH - state.displaySize / 2;
+  state.posY = (row -1 + 0.5) * tilePxH - state.displaySize / 2;
 
   state.character.style.left = `${state.posX}px`;
   state.character.style.top = `${state.posY}px`;
