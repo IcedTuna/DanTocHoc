@@ -1,4 +1,7 @@
 // stage5_quest.js
+import { state } from "../state.js";
+import { renderBoxes } from "../xGeneral/d_boxRenderer.js"; // chỉnh path tương ứng với vị trí file thực tế
+import { clearClickTarget } from "../xGeneral/clickToMove.js"; // chỉnh path nếu clickToMove nằm chỗ khác
 
 const STAGE5_QUEST_ANCHORS = {
   stairLeft: {
@@ -21,8 +24,6 @@ const MARK_CFG = {
   imgSrc: new URL("../../img/quest_mark.png", import.meta.url).href,
   sizePx: 36
 };
-import {state} from "../state.js"
-import { renderBoxes } from "../xGeneral/d_boxRenderer.js"; // chỉnh path tương ứng với vị trí file thực tế
 
 let introHandle = null;
 let stairHandle = null;
@@ -56,7 +57,7 @@ function getHost() {
 }
 
 function getGameState() {
-  return typeof getStateRef === "function" ? getStateRef() : null;
+  return typeof getStateRef === "function" ? getStateRef() : state;
 }
 
 function getActiveAnchor() {
@@ -70,6 +71,14 @@ function getAnchorCoords(host, anchor) {
     x: host.clientWidth * anchor.xRatio,
     y: host.clientHeight * anchor.yRatio
   };
+}
+
+function isStage5LabelInteractable(label) {
+  const s = getGameState();
+  if (!s || s.gamePhase !== "stage5") return false;
+  if (!label || label.style.display === "none") return false;
+  if (stage5QuestState.dialogOpen) return false;
+  return true;
 }
 
 export function setStage5OnComplete(callback) {
@@ -149,14 +158,18 @@ export function ensureStage5QuestMark(stateObj, stageEl) {
 
   let label = document.getElementById("stage5-quest-label");
   if (!label) {
-    label = document.createElement("div");
+    label = document.createElement("button"); // dùng button để chuẩn accessibility + click/tap
+    label.type = "button";
     label.id = "stage5-quest-label";
+    label.className = "btn stage5-quest-btn";
+    label.dataset.ui = "true";
     Object.assign(label.style, {
       display: "none",
       position: "absolute",
       transform: "translate(-50%, -100%)",
       zIndex: "43",
-      pointerEvents: "none",
+      pointerEvents: "auto",
+      cursor: "pointer",
       whiteSpace: "nowrap",
       fontFamily: '"Courier New", Courier, monospace',
       fontWeight: "700",
@@ -167,6 +180,20 @@ export function ensureStage5QuestMark(stateObj, stageEl) {
       borderRadius: "6px",
       padding: "3px 8px"
     });
+
+    label.addEventListener("pointerdown", (e) => {
+      e.stopPropagation();
+      try {
+        clearClickTarget("stage5_label_click");
+      } catch (_) {}
+    });
+
+    label.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!isStage5LabelInteractable(label)) return;
+      handleStage5Interact();
+    });
+
     host.appendChild(label);
   }
 
@@ -198,6 +225,7 @@ export function updateStage5QuestProximity(stateObj) {
 
   label.style.display = near ? "block" : "none";
 }
+
 export function showStage5IntroBox(stateObj, lines = null) {
   if (stateObj) getStateRef = () => stateObj;
   if (stage5IntroState.shown || stage5IntroState.open) return;
@@ -227,6 +255,7 @@ export function showStage5IntroBox(stateObj, lines = null) {
     }
   });
 }
+
 export async function openStage5StairDialog(lines = null) {
   const host = getHost();
   if (!host) return;
@@ -291,7 +320,7 @@ if (!keydownBound) {
     if (!s || s.gamePhase !== "stage5") return;
     if (e.key === "f" || e.key === "F") {
       const label = document.getElementById("stage5-quest-label");
-      if (label && label.style.display !== "none" && !stage5QuestState.dialogOpen) {
+      if (isStage5LabelInteractable(label)) {
         handleStage5Interact();
       }
     }

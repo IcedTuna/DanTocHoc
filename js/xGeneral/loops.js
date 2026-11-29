@@ -1,4 +1,4 @@
-// loops.js
+// ./loops.js
 import { dom, SPRITE_CFG, state } from "../state.js";
 import {
   animate,
@@ -10,6 +10,12 @@ import {
 } from "./b_helpers.js";
 import { checkCharacterRegion } from "./a_regionMap.js";
 import { canMoveMapTo, getMapFrame } from "./c_stageMap.js";
+import {
+  bindClickToMove,
+  clearClickTarget,
+  hasManualKeyInput,
+  stepClickToMove
+} from "./clickToMove.js";
 import {
   isStage4MovingDisabled,
   ensureStage4GameplayInLoop,
@@ -26,6 +32,30 @@ import {
 import { ensureStage6LeftTextbox } from "../stages/stage6.js";
 import { stepStage7Cutscene } from "../stage7/stage7_cutscene.js";
 import { isStage7MovementLocked, updateStage7GameplayProximity } from "../stage7/stage7_gameplay.js";
+
+function loopLog(loopName, payload) {
+  if (!state?.debugClickMove && !(typeof window !== "undefined" && window.__DEBUG_CLICK_MOVE__)) {
+    return;
+  }
+  console.log(`[Loops:${loopName}]`, payload);
+}
+function getActiveStageContainer(phase) {
+  const frameId =
+    phase === "stage4"
+      ? "stage4-map-frame"
+      : phase === "stage7"
+        ? "stage7-map-frame"
+        : null;
+  const mapFrame = frameId ? getMapFrame(frameId) : null;
+  if (mapFrame) return mapFrame;
+
+  const phaseEl = document.getElementById(phase);
+  if (phaseEl) return phaseEl;
+
+  return state.stage || dom?.stage || null;
+}
+// Tự gắn listener click/tap-to-move 1 lần cho các stage cho phép di chuyển
+bindClickToMove(new Set(["stage2", "stage4", "stage5", "stage7"]));
 
 function updateCrowdAnimation(crowdId, selector, deltaTime) {
   if (!deltaTime) return;
@@ -46,6 +76,7 @@ function updateCrowdAnimation(crowdId, selector, deltaTime) {
     npc.style.backgroundPosition = bgPos;
   });
 }
+
 export function stage1Loop(timestamp) {
   if (state.gamePhase !== "stage1") return;
   const deltaTime = state.lastTime ? timestamp - state.lastTime : 0;
@@ -53,6 +84,7 @@ export function stage1Loop(timestamp) {
   animate(deltaTime);
   requestAnimationFrame(stage1Loop);
 }
+
 export function stage2CutsceneLoop(timestamp) {
   if (state.gamePhase !== "stage2-cutscene") return;
   const rawDelta = state.lastTime ? timestamp - state.lastTime : 0;
@@ -115,11 +147,21 @@ export function stage2CutsceneLoop(timestamp) {
   animate(deltaTime);
   requestAnimationFrame(stage2CutsceneLoop);
 }
+
 export function stage2Loop(timestamp) {
   if (state.gamePhase !== "stage2") return;
 
   const deltaTime = state.lastTime ? timestamp - state.lastTime : 0;
   state.lastTime = timestamp;
+
+  if (!state.stage) {
+    loopLog("stage2Loop", "state.stage bị null/undefined");
+    requestAnimationFrame(stage2Loop);
+    return;
+  }
+
+  const maxW = state.stage.clientWidth;
+  const maxH = state.stage.clientHeight;
 
   let dx = 0;
   let dy = 0;
@@ -131,6 +173,7 @@ export function stage2Loop(timestamp) {
   updateFacing();
 
   if (dx !== 0 || dy !== 0) {
+    clearClickTarget("stage2_key");
     if (dom.textbox3) dom.textbox3.style.display = "none";
     const len = Math.hypot(dx, dy);
     dx /= len;
@@ -140,19 +183,34 @@ export function stage2Loop(timestamp) {
     state.posX += (dx * currentSpeed * deltaTime) / 1000;
     state.posY += (dy * currentSpeed * deltaTime) / 1000;
 
-    state.posX = Math.max(0, Math.min(state.posX, state.stage.clientWidth - state.displaySize));
-    state.posY = Math.max(0, Math.min(state.posY, state.stage.clientHeight - state.displaySize));
+    state.posX = Math.max(0, Math.min(state.posX, maxW - state.displaySize));
+    state.posY = Math.max(0, Math.min(state.posY, maxH - state.displaySize));
 
     updatePosition();
     setAnimation(state.keys.shift ? "run" : "walk");
     checkCharacterRegion();
   } else {
-    setAnimation("idle");
+    const movedByClick = stepClickToMove(deltaTime, {
+      maxW,
+      maxH,
+      useCollision: false,
+      horizontalOnly: false,
+      onStartMove: () => {
+        if (dom.textbox3) dom.textbox3.style.display = "none";
+      }
+    });
+
+    if (movedByClick) {
+      checkCharacterRegion();
+    } else {
+      setAnimation("idle");
+    }
   }
 
   animate(deltaTime);
   requestAnimationFrame(stage2Loop);
 }
+
 export function stage4CutsceneLoop(timestamp, onComplete) {
   if (state.gamePhase !== "stage4-cutscene") return;
 
@@ -183,6 +241,7 @@ export function stage4CutsceneLoop(timestamp, onComplete) {
   animate(deltaTime);
   requestAnimationFrame((ts) => stage4CutsceneLoop(ts, onComplete));
 }
+
 export function stage4IntroLoop(timestamp) {
   if (state.gamePhase !== "stage4-intro") return;
   const deltaTime = state.lastTime ? timestamp - state.lastTime : 0;
@@ -190,6 +249,7 @@ export function stage4IntroLoop(timestamp) {
   animate(deltaTime);
   requestAnimationFrame(stage4IntroLoop);
 }
+
 export function stage4Loop(timestamp) {
   if (state.gamePhase !== "stage4") return;
 
@@ -201,8 +261,9 @@ export function stage4Loop(timestamp) {
   const frame = getMapFrame("stage4-map-frame");
   const maxW = frame ? frame.clientWidth : state.stage.clientWidth;
   const maxH = frame ? frame.clientHeight : state.stage.clientHeight;
+  const movingDisabled = isStage4MovingDisabled();
 
-  if (!isStage4MovingDisabled()) {
+  if (!movingDisabled) {
     let dx = 0;
     let dy = 0;
     if (state.keys.w) dy -= 1;
@@ -219,6 +280,7 @@ export function stage4Loop(timestamp) {
     updateFacing();
 
     if (dx !== 0 || dy !== 0) {
+      clearClickTarget("stage4_key");
       const len = Math.hypot(dx, dy);
       dx /= len;
       dy /= len;
@@ -240,10 +302,20 @@ export function stage4Loop(timestamp) {
       updatePosition();
       setAnimation(state.keys.shift ? "run" : "walk");
     } else {
-      setAnimation("idle");
+      const movedByClick = stepClickToMove(deltaTime, {
+        maxW,
+        maxH,
+        useCollision: true,
+        horizontalOnly: false
+      });
+      if (!movedByClick) {
+        setAnimation("idle");
+      }
     }
   } else {
+    clearClickTarget("stage4_moving_disabled");
     updateFacing();
+    setAnimation("idle");
   }
 
   animate(deltaTime);
@@ -251,6 +323,7 @@ export function stage4Loop(timestamp) {
   updateStage4QuestProximity();
   requestAnimationFrame(stage4Loop);
 }
+
 export function stage5Loop(timestamp) {
   if (state.gamePhase !== "stage5") return;
 
@@ -265,7 +338,9 @@ export function stage5Loop(timestamp) {
   const groundRatio = 0.92;
   state.posY = Math.max(0, maxH * groundRatio - state.displaySize);
 
-  if (!isStage5QuestDialogOpen()) {
+  const dialogOpen = isStage5QuestDialogOpen();
+
+  if (!dialogOpen) {
     let dx = 0;
     if (state.keys.a && !state.keys.d) {
       dx = -1;
@@ -279,6 +354,7 @@ export function stage5Loop(timestamp) {
     updateFacing();
 
     if (dx !== 0) {
+      clearClickTarget("stage5_key");
       if (isStage5IntroOpen()) {
         closeStage5IntroBox();
       }
@@ -290,10 +366,25 @@ export function stage5Loop(timestamp) {
       updatePosition();
       setAnimation(state.keys.shift ? "run" : "walk");
     } else {
-      updatePosition();
-      setAnimation("idle");
+      const movedByClick = stepClickToMove(deltaTime, {
+        maxW,
+        maxH,
+        useCollision: false,
+        horizontalOnly: true,
+        onStartMove: () => {
+          if (isStage5IntroOpen()) {
+            closeStage5IntroBox();
+          }
+        }
+      });
+
+      if (!movedByClick) {
+        updatePosition();
+        setAnimation("idle");
+      }
     }
   } else {
+    clearClickTarget("stage5_dialog_open");
     updateFacing();
     updatePosition();
     setAnimation("idle");
@@ -303,10 +394,12 @@ export function stage5Loop(timestamp) {
   updateStage5QuestProximity(state);
   requestAnimationFrame(stage5Loop);
 }
+
 let placedOnRight = false;
 export function resetStage6LoopPlacement() {
   placedOnRight = false;
 }
+
 export function stage6Loop(timestamp) {
   if (state.gamePhase !== "stage6") return;
 
@@ -347,6 +440,7 @@ export function stage6Loop(timestamp) {
 
   requestAnimationFrame(stage6Loop);
 }
+
 export function stage7Loop(timestamp) {
   if (state.gamePhase !== "stage7") return;
 
@@ -356,8 +450,9 @@ export function stage7Loop(timestamp) {
   const frame = getMapFrame("stage7-map-frame");
   const maxW = frame ? frame.clientWidth : state.stage.clientWidth;
   const maxH = frame ? frame.clientHeight : state.stage.clientHeight;
+  const locked = isStage7MovementLocked();
 
-  if (!isStage7MovementLocked()) {
+  if (!locked) {
     let dx = 0;
     let dy = 0;
     if (state.keys.w) dy -= 1;
@@ -374,6 +469,7 @@ export function stage7Loop(timestamp) {
     updateFacing();
 
     if (dx !== 0 || dy !== 0) {
+      clearClickTarget("stage7_key");
       const len = Math.hypot(dx, dy);
       dx /= len;
       dy /= len;
@@ -394,10 +490,21 @@ export function stage7Loop(timestamp) {
 
       updatePosition();
       setAnimation(state.keys.shift ? "run" : "walk");
+    } else if (!hasManualKeyInput(false)) {
+      const movedByClick = stepClickToMove(deltaTime, {
+        maxW,
+        maxH,
+        useCollision: true,
+        horizontalOnly: false
+      });
+      if (!movedByClick) {
+        setAnimation("idle");
+      }
     } else {
       setAnimation("idle");
     }
   } else {
+    clearClickTarget("stage7_locked");
     updateFacing();
     setAnimation("idle");
   }
@@ -407,6 +514,7 @@ export function stage7Loop(timestamp) {
   updateStage7GameplayProximity();
   requestAnimationFrame(stage7Loop);
 }
+
 export function stage7CutsceneLoop(timestamp) {
   if (state.gamePhase !== "stage7-cutscene") return;
 
@@ -420,6 +528,7 @@ export function stage7CutsceneLoop(timestamp) {
 
   requestAnimationFrame(stage7CutsceneLoop);
 }
+
 export function stage8Loop(timestamp) {
   if (state.gamePhase !== "stage8") return;
 
@@ -433,6 +542,7 @@ export function stage8Loop(timestamp) {
 
   requestAnimationFrame(stage8Loop);
 }
+
 export function stage9Loop(timestamp) {
   if (state.gamePhase !== "stage9") return;
 
